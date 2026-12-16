@@ -1,4 +1,4 @@
-# 🌊 OceanVista — Ocean Data Visualization System
+# 🌊 TRINETRA — Ocean Data Visualization System
 
 > **An interactive web-based 3D ocean visualization platform for integrating, exploring, and analyzing ocean model data and in-situ observations.**
 
